@@ -5,7 +5,9 @@
   </picture>
 </a></p>
 
-I build web apps with Go and React, and Android apps with Flutter. I live in Depok, Indonesia, and work as a software engineer at Zipay, where I build dashboards with Next.js and help fix the Go services.
+I'm a software engineer from Depok, Indonesia. I build web apps with Go and React, and Android apps with Flutter.
+
+I care about the parts nobody sees: money that adds up to the last rupiah, payments that count only once, and apps that keep working without internet.
 
 The city above is my portfolio. Every tall building is a project you can open.
 
