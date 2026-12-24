@@ -40,9 +40,9 @@ for (const [light, sky, ink] of [['day', '#a5dfe2', '#14253d'], ['night', '#141b
 }
 
 for (const [file, label, color, ink] of [
-  ['portfolio', 'Walk through my city', '#0b6b45', '#ffffff'],
+  ['email', "Let's work together", '#0b6b45', '#ffffff'],
+  ['portfolio', 'Walk through my city', '#a5dfe2', '#14253d'],
   ['cv', 'Download my CV', '#a5dfe2', '#14253d'],
-  ['email', 'Email me', '#a5dfe2', '#14253d'],
 ]) {
   const text = await words(label, JERSEY, 52, ink);
   await sign(text.info.width + 72, 88, 8, color).composite([{ input: text.data, left: 36, top: 24 }]).png({ palette: true }).toFile(`images/${file}.png`);

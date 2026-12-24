@@ -5,16 +5,20 @@
   </picture>
 </a></p>
 
-I'm a software engineer from Depok, Indonesia. I build web apps with Go and React, and Android apps with Flutter.
+### Hi, I'm Ilham.
 
-I care about the parts nobody sees: money that adds up to the last rupiah, payments that count only once, and apps that keep working without internet.
+I'm a software engineer from Depok, Indonesia. I started out in frontend, then spent two years testing software for a living. That taught me where things break, and it still shapes how I build.
+
+I make web and Android apps, from the database to the screen. What I enjoy most is taking a problem that slows a company down, and turning it into an app that people there can simply use.
+
+Do you have a problem like that, or an idea for an app? I'm open to building it together.
 
 The city above is my portfolio. Every tall building is a project you can open.
 
 <p>
+  <a href="mailto:gepedevelop@gmail.com"><img src="images/email.png" height="44" alt="Let's work together, by email"></a>&nbsp;
   <a href="https://gepedev.my.id"><img src="images/portfolio.png" height="44" alt="Walk through my city"></a>&nbsp;
-  <a href="https://gepedev.my.id/cv-ilham-gilang-pamungkas.pdf"><img src="images/cv.png" height="44" alt="Download my CV"></a>&nbsp;
-  <a href="mailto:gepedevelop@gmail.com"><img src="images/email.png" height="44" alt="Email me"></a>
+  <a href="https://gepedev.my.id/cv-ilham-gilang-pamungkas.pdf"><img src="images/cv.png" height="44" alt="Download my CV"></a>
 </p>
 
 ## Projects
